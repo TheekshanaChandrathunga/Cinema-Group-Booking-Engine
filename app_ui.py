@@ -95,7 +95,7 @@ with left:
             grid_ids[y, x] = -1
             grid_labels[y, x] = "H"
 
-    palette = ["#f4f6f8", "#60a3c4"] + list(plt.get_cmap("tab20").colors)
+    palette = ["#f4f6f8", "#cea4bc"] + list(plt.get_cmap("tab20").colors)
     cmap = ListedColormap(palette[: len(group_to_num) + 2])
     shifted_ids = grid_ids + 1  # -1->0 (HELD), 0->1 (FREE), 1..N->2..N+1 (GROUPS)
 
